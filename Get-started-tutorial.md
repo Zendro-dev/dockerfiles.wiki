@@ -2,7 +2,7 @@
 
 ### Installation and setup
 
-Open ScienceDbBackend project/folder and run following (_Note:_ examples represent how to create taxon Data-Model which has 3 attributes: name, taxonomic_level, parent_id):
+1. Open ScienceDbBackend project/folder and run following (_Note:_ examples represent how to create taxon Data-Model which has 3 attributes: name, taxonomic_level, parent_id):
 
 ````
 ./node_modules/.bin/sequelize model:create --name taxon --attributes 'name:string, taxonomic_level:string, parent_id:integer'
