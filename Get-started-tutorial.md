@@ -9,7 +9,7 @@
 cd /server/models
 ````
 
-   Currently the model have to be modified manually (see examples bellow).
+      Currently the model have to be modified manually (see examples bellow).
    * automatically generated model:
    ````
    'use strict';
